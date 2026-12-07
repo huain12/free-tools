@@ -98,4 +98,23 @@
   /* ----- Footer year ----- */
   var y = document.getElementById("year");
   if (y) y.textContent = new Date().getFullYear();
+
+  /* ----- Go to top button ----- */
+  var goTop = document.getElementById("go-top");
+  if (goTop) {
+    var reduceMotion = false;
+    try {
+      reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    } catch (e) { /* no matchMedia */ }
+    var onScrollTop = function () {
+      var y2 = window.scrollY || window.pageYOffset || 0;
+      if (y2 > 300) { goTop.classList.add("visible"); }
+      else { goTop.classList.remove("visible"); }
+    };
+    window.addEventListener("scroll", onScrollTop, { passive: true });
+    onScrollTop();
+    goTop.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+    });
+  }
 })();
