@@ -100,8 +100,10 @@
   if (y) y.textContent = new Date().getFullYear();
 
   /* ----- Go to top button ----- */
-  var goTop = document.getElementById("go-top");
-  if (goTop) {
+  /* The button sits after this script in the HTML, so init after parsing. */
+  var initGoTop = function () {
+    var goTop = document.getElementById("go-top");
+    if (!goTop) return;
     var reduceMotion = false;
     try {
       reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -116,5 +118,10 @@
     goTop.addEventListener("click", function () {
       window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
     });
+  };
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initGoTop);
+  } else {
+    initGoTop();
   }
 })();
