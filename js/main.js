@@ -1,0 +1,94 @@
+/* Free Tools — shared behaviour: theme toggle, mobile nav, homepage search, copy buttons. */
+(function () {
+  "use strict";
+
+  /* ----- Theme: light default, persisted in localStorage ----- */
+  var root = document.documentElement;
+  var stored = null;
+  try { stored = localStorage.getItem("ft-theme"); } catch (e) { /* private mode */ }
+  if (stored === "dark" || stored === "light") {
+    root.setAttribute("data-theme", stored);
+  }
+  function syncToggleLabel() {
+    var btn = document.getElementById("theme-toggle");
+    if (btn) btn.textContent = root.getAttribute("data-theme") === "dark" ? "☀ Light" : "🌙 Dark";
+  }
+  syncToggleLabel();
+  var toggle = document.getElementById("theme-toggle");
+  if (toggle) {
+    toggle.addEventListener("click", function () {
+      var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("ft-theme", next); } catch (e) { /* ignore */ }
+      syncToggleLabel();
+    });
+  }
+
+  /* ----- Mobile nav ----- */
+  var navToggle = document.getElementById("nav-toggle");
+  var nav = document.getElementById("main-nav");
+  if (navToggle && nav) {
+    navToggle.addEventListener("click", function () {
+      nav.classList.toggle("open");
+    });
+  }
+
+  /* ----- Homepage live search ----- */
+  var search = document.getElementById("tool-search");
+  if (search) {
+    search.addEventListener("input", function () {
+      var q = search.value.trim().toLowerCase();
+      var anyVisible = false;
+      document.querySelectorAll(".tool-card").forEach(function (card) {
+        var hay = (card.getAttribute("data-name") || "") + " " +
+                  (card.getAttribute("data-keywords") || "") + " " +
+                  card.textContent;
+        var show = !q || hay.toLowerCase().indexOf(q) !== -1;
+        card.style.display = show ? "" : "none";
+        if (show) anyVisible = true;
+      });
+      document.querySelectorAll("[data-cat-section]").forEach(function (sec) {
+        var visible = sec.querySelectorAll(".tool-card:not([style*='none'])").length > 0;
+        sec.style.display = visible ? "" : "none";
+      });
+      var noRes = document.getElementById("no-results");
+      if (noRes) noRes.style.display = anyVisible ? "none" : "block";
+      var pop = document.getElementById("popular-section");
+      var lat = document.getElementById("latest-section");
+      [pop, lat].forEach(function (s) { if (s) s.style.display = q ? "none" : ""; });
+    });
+  }
+
+  /* ----- Copy buttons: data-copy="#id" copies that element's text/value ----- */
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest("[data-copy]");
+    if (!btn) return;
+    var target = document.querySelector(btn.getAttribute("data-copy"));
+    if (!target) return;
+    var text = ("value" in target) ? target.value : target.textContent;
+    if (!text) return;
+    function done() {
+      var old = btn.textContent;
+      btn.textContent = "Copied!";
+      setTimeout(function () { btn.textContent = old; }, 1500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+    } else {
+      fallbackCopy(text); done();
+    }
+  });
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); } catch (e) { /* ignore */ }
+    document.body.removeChild(ta);
+  }
+
+  /* ----- Footer year ----- */
+  var y = document.getElementById("year");
+  if (y) y.textContent = new Date().getFullYear();
+})();
