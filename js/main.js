@@ -36,7 +36,7 @@
   /* ----- Homepage live search ----- */
   var search = document.getElementById("tool-search");
   if (search) {
-    search.addEventListener("input", function () {
+    var applySearch = function () {
       var q = search.value.trim().toLowerCase();
       var anyVisible = false;
       document.querySelectorAll(".tool-card").forEach(function (card) {
@@ -61,7 +61,9 @@
       var pop = document.getElementById("popular-section");
       var lat = document.getElementById("latest-section");
       [pop, lat].forEach(function (s) { if (s) s.style.display = q ? "none" : ""; });
-    });
+    };
+    search.addEventListener("input", applySearch);
+    applySearch();
   }
 
   /* ----- Copy buttons: data-copy="#id" copies that element's text/value ----- */
