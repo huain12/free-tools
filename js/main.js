@@ -52,7 +52,12 @@
         sec.style.display = visible ? "" : "none";
       });
       var noRes = document.getElementById("no-results");
-      if (noRes) noRes.style.display = anyVisible ? "none" : "block";
+      if (noRes) {
+        /* Show only for a real query with zero matches; an empty search never shows it. */
+        var showNoRes = !!q && !anyVisible;
+        noRes.hidden = !showNoRes;
+        noRes.style.display = showNoRes ? "block" : "none";
+      }
       var pop = document.getElementById("popular-section");
       var lat = document.getElementById("latest-section");
       [pop, lat].forEach(function (s) { if (s) s.style.display = q ? "none" : ""; });
