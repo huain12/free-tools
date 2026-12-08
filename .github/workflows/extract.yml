@@ -1,0 +1,25 @@
+name: Extract SEO retrofit
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip retrofit and clean up
+        run: |
+          unzip -o free-tools.zip
+          rm free-tools.zip
+          rm .github/workflows/extract.yml
+      - name: Commit extracted files
+        run: |
+          git config user.name "huain12"
+          git config user.email "huain324@gmail.com"
+          git add -A
+          git commit -m "Extract SEO retrofit files" || echo "No changes to commit"
+          git push
