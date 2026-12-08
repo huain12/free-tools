@@ -1,0 +1,25 @@
+name: Move retrofit to root
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Move site files to repo root
+        run: |
+          cp -a free-tools/. .
+          rm -rf free-tools
+          rm .github/workflows/move-to-root.yml
+      - name: Commit moved files
+        run: |
+          git config user.name "huain12"
+          git config user.email "huain324@gmail.com"
+          git add -A
+          git commit -m "Move SEO retrofit files to repo root" || echo "No changes to commit"
+          git push
