@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111a2e">
+<link rel="icon" type="image/png" href="../favicon.png">
+<title>Free Name Generator Online – 8 Name Generators for Gaming, YouTube, Business &amp; More</title>
+<meta name="description" content="Generate free names online with 8 name generators: gaming, YouTube channel, business, Instagram, fantasy, baby, nickname and clan names. Copy and save favorites.">
+<meta name="keywords" content="name generator, free name generator, gaming name generator, youtube channel name generator, business name generator, instagram username generator, fantasy name generator, baby name generator, nickname generator, clan name generator">
+<link rel="canonical" href="https://huain12.github.io/free-tools/name-generator/">
+<meta property="og:title" content="Free Name Generator Online – 8 Name Generators for Gaming, YouTube, Business &amp; More">
+<meta property="og:description" content="Generate free names online with 8 name generators: gaming, YouTube channel, business, Instagram, fantasy, baby, nickname and clan names. Copy and save favorites.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huain12.github.io/free-tools/name-generator/">
+<meta property="og:site_name" content="Free Tools">
+<meta property="og:image" content="https://huain12.github.io/free-tools/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Free Tools – 21 free online tools including a name generator for gaming, YouTube, business and more">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Name Generator Online – 8 Name Generators for Gaming, YouTube, Business &amp; More">
+<meta name="twitter:description" content="Generate free names online with 8 name generators: gaming, YouTube channel, business, Instagram, fantasy, baby, nickname and clan names. Copy and save favorites.">
+<meta name="twitter:image" content="https://huain12.github.io/free-tools/og-image.png">
+<!-- Monetag Multitag (Free Tools zone 322153; domain huain12.github.io verified in Monetag) -->
+<script src="https://quge5.com/88/tag.min.js" data-zone="322153" async data-cfasync="false"></script>
+<script>try{var t=localStorage.getItem('ft-theme');if(t){document.documentElement.setAttribute('data-theme',t);}else{document.documentElement.setAttribute('data-theme','dark');}}catch(e){document.documentElement.setAttribute('data-theme','dark');}</script>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+/* Name Generator page — neon accents, page-scoped (ng-). Uses the site's CSS variables. */
+.ng-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin: 20px 0; }
+@media (max-width: 720px) { .ng-grid { grid-template-columns: 1fr; gap: 14px; } }
+.ng-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+  padding: 20px; box-shadow: var(--shadow-card);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  animation: card-in 0.4s ease backwards;
+}
+.ng-card:hover {
+  transform: translateY(-3px); border-color: #22d3ee;
+  box-shadow: 0 0 0 1px rgba(34, 211, 238, 0.35), 0 8px 28px rgba(34, 211, 238, 0.18), 0 18px 36px rgba(0, 0, 0, 0.35);
+}
+.ng-head { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 12px; }
+.ng-icon {
+  flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center;
+  width: 48px; height: 48px; border-radius: 14px; font-size: 1.5rem; line-height: 1;
+  background: linear-gradient(135deg, rgba(34, 211, 238, 0.25), rgba(124, 58, 237, 0.25));
+  border: 1px solid rgba(34, 211, 238, 0.4);
+  box-shadow: 0 0 14px rgba(34, 211, 238, 0.25);
+}
+.ng-card h2 { margin: 0 0 2px; font-size: 1.2rem; }
+.ng-card .ng-desc { margin: 0; color: var(--muted); font-size: 0.93rem; }
+.ng-actions { margin: 12px 0 4px; }
+.ng-card .btn-primary {
+  background: linear-gradient(135deg, #06b6d4, #7c3aed); border: none;
+  box-shadow: 0 4px 16px rgba(124, 58, 237, 0.35);
+}
+.ng-card .btn-primary:hover { background: linear-gradient(135deg, #0891b2, #6d28d9); }
+.ng-results { list-style: none; padding: 0; margin: 12px 0 0; }
+.ng-results li {
+  display: flex; gap: 8px; align-items: center;
+  background: var(--bg); border: 1px solid var(--border); border-radius: 10px;
+  padding: 9px 12px; margin-bottom: 8px; animation: card-in 0.3s ease backwards;
+}
+.ng-results li span { flex: 1; font-weight: 600; word-break: break-word; }
+.ng-fav {
+  background: none; border: none; cursor: pointer; font-size: 1.2rem; line-height: 1;
+  color: var(--muted); padding: 4px 6px; transition: transform 0.15s ease, color 0.15s ease;
+}
+.ng-fav:hover { transform: scale(1.2); }
+.ng-fav[aria-pressed="true"] { color: #fbbf24; text-shadow: 0 0 10px rgba(251, 191, 36, 0.6); }
+.ng-copy { white-space: nowrap; }
+.ng-hint { margin-top: 10px; }
+.ng-favs {
+  background: var(--surface); border: 1px solid rgba(124, 58, 237, 0.5); border-radius: 16px;
+  padding: 20px; margin: 20px 0; box-shadow: 0 0 0 1px rgba(124, 58, 237, 0.2), 0 8px 28px rgba(124, 58, 237, 0.15);
+}
+.ng-favs h2 { margin: 0 0 4px; }
+.ng-favs .ng-desc { color: var(--muted); margin: 0 0 12px; font-size: 0.93rem; }
+.ng-fav-list { list-style: none; padding: 0; margin: 12px 0 0; }
+.ng-fav-list li {
+  display: flex; gap: 8px; align-items: center;
+  background: var(--bg); border: 1px solid var(--border); border-radius: 10px;
+  padding: 9px 12px; margin-bottom: 8px;
+}
+.ng-fav-list li span { flex: 1; font-weight: 600; word-break: break-word; }
+.ng-remove {
+  background: none; border: none; cursor: pointer; font-size: 1.1rem; line-height: 1;
+  color: var(--bad); padding: 4px 8px;
+}
+.ng-remove:hover { transform: scale(1.15); }
+@media (prefers-reduced-motion: reduce) {
+  .ng-card, .ng-results li { animation: none !important; transition: none !important; }
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Name Generator",
+  "url": "https://huain12.github.io/free-tools/name-generator/",
+  "applicationCategory": "Utilities",
+  "operatingSystem": "Any",
+  "description": "Generate free names online with 8 name generators: gaming, YouTube channel, business, Instagram, fantasy, baby, nickname and clan names. Copy and save your favorites.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is this name generator really free?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. All 8 name generators on this page are completely free to use. There is no sign-up, no download and no limit on how many names you generate." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use the generated names for my YouTube channel, business or game?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every name this tool creates is free to use for your YouTube channel, business, game, Instagram account or clan. Check availability on the platform first, since popular names may already be taken." }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I save my favorite names?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Click the star next to any generated name to add it to your favorites. Favorites are saved in your browser with localStorage, so they stay there when you come back on the same device." }
+    },
+    {
+      "@type": "Question",
+      "name": "Are the baby names real names with meanings?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. The baby name generator uses real boy, girl and unisex names with their meanings. Pick a gender and a style — modern, classic or unique — to get 10 names at a time." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I generate Instagram usernames without numbers?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Choose the minimal or aesthetic style and the generator creates clean, handle-safe usernames using dots and underscores instead of random numbers." }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to sign up or download anything?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Everything runs in your browser. No account, no app and no upload is needed — just pick a generator and click Generate Names." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="logo" href="../index.html">Free<span>Tools</span></a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Menu">&#9776; Menu</button>
+<nav class="main-nav" id="main-nav"><a href="../index.html">Home</a><a href="../index.html#tools">Tools</a><a href="../about.html">About</a><a href="../contact.html">Contact</a>
+<button class="icon-btn" id="theme-toggle" type="button">&#127769; Dark</button>
+</nav></div></header>
+<main class="container">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> &raquo; <a href="../index.html#cat-names">Names</a> &raquo; Name Generator</nav>
+<h1>Free Name Generator Online</h1>
+<p class="page-intro">Generate the perfect name in seconds — with 8 free name generators in one place. Create cool gaming names, catchy YouTube channel names, brandable business names, unique Instagram usernames, fantasy character names, baby names with meanings, fun nicknames and powerful clan and gang names. Every name is generated instantly in your browser, free to use, easy to copy, and you can star your favorites to keep them for later.</p>
+
+<section class="ng-favs" id="favorites" aria-label="My favorite names">
+<h2>&#11088; My Favorite Names</h2>
+<p class="ng-desc">Star any name below to save it here. Favorites are stored in your browser, so they stay saved when you come back.</p>
+<p class="note" id="favs-count">You have 0 favorite names.</p>
+<div class="row ng-actions">
+<button class="btn btn-secondary btn-small" id="favs-copy-all" type="button">Copy All Favorites</button>
+<button class="btn btn-secondary btn-small" id="favs-clear" type="button">Clear All</button>
+</div>
+<ul class="ng-fav-list" id="favs-list"></ul>
+<p class="note ng-empty" id="favs-empty">No favorites yet — generate some names and tap the star next to the ones you like.</p>
+</section>
+
+<div class="ng-grid">
+
+<section class="ng-card" id="gen-gaming" data-gen="gaming">
+<div class="ng-head"><span class="ng-icon" aria-hidden="true">&#127918;</span><div>
+<h2>Gaming Name Generator</h2>
+<p class="ng-desc">Cool, pro, funny and dark gamer tags for any game.</p></div></div>
+<div class="field"><label for="gaming-keyword">Keyword (optional)</label>
+<input type="text" id="gaming-keyword" placeholder="e.g. shadow, dragon"></div>
+<div class="field"><label for="gaming-style">Style</label>
+<select id="gaming-style">
+<option value="cool">Cool</option>
+<option value="funny">Funny</option>
+<option value="pro">Pro</option>
+<option value="dark">Dark</option>
+</select></div>
+<div class="row ng-actions">
+<button class="btn btn-primary" type="button" data-action="generate">Generate Names</button>
+<button class="btn btn-secondary" type="button" data-action="regen">Regenerate</button>
+<button class="btn btn-secondary" type="button" data-action="copy-all">Copy All</button>
+</div>
+<ul class="ng-results" aria-live="polite"></ul>
+<p class="note ng-hint">Pick a style, add a keyword if you like, then hit Generate Names.</p>
+</section>
+
+<section class="ng-card" id="gen-youtube" data-gen="youtube">
+<div class="ng-head"><span class="ng-icon" aria-hidden="true">&#9654;&#65039;</span><div>
+<h2>YouTube Channel Name Generator</h2>
+<p class="ng-desc">Catchy, professional and memorable channel names for any niche.</p></div></div>
+<div class="field"><label for="youtube-topic">Channel topic or niche</label>
+<input type="text" id="youtube-topic" value="Gaming" placeholder="e.g. Gaming, Cooking, Fitness"></div>
+<div class="field"><label for="youtube-style">Style</label>
+<select id="youtube-style">
+<option value="catchy">Catchy</option>
+<option value="professional">Professional</option>
+<option value="funny">Funny</option>
+<option value="minimal">Minimal</option>
+</select></div>
+<div class="row ng-actions">
+<button class="btn btn-primary" type="button" data-action="generate">Generate Names</button>
+<button class="btn btn-secondary" type="button" data-action="regen">Regenerate</button>
+<button class="btn btn-secondary" type="button" data-action="copy-all">Copy All</button>
+</div>
+<ul class="ng-results" aria-live="polite"></ul>
+<p class="note ng-hint">Type your niche, pick a style, then hit Generate Names.</p>
+</section>
+<section class="ng-card" id="gen-business" data-gen="business">
+<div class="ng-head"><span class="ng-icon" aria-hidden="true">&#128188;</span><div>
+<h2>Business Name Generator</h2>
+<p class="ng-desc">Brandable, professional business names for your startup or shop.</p></div></div>
+<div class="field"><label for="business-keyword">Business keyword or industry</label>
+<input type="text" id="business-keyword" placeholder="e.g. coffee, tech, fitness"></div>
+<div class="field"><label for="business-style">Style</label>
+<select id="business-style">
+<option value="modern">Modern</option>
+<option value="luxury">Luxury</option>
+<option value="playful">Playful</option>
+<option value="tech">Tech</option>
+</select></div>
+<div class="row ng-actions">
+<button class="btn btn-primary" type="button" data-action="generate">Generate Names</button>
+<button class="btn btn-secondary" type="button" data-action="regen">Regenerate</button>
+<button class="btn btn-secondary" type="button" data-action="copy-all">Copy All</button>
+</div>
+<ul class="ng-results" aria-live="polite"></ul>
+<p class="note ng-hint">Type your industry or leave it blank for brandable names.</p>
+</section>
+
+<section class="ng-card" id="gen-instagram" data-gen="instagram">
+<div class="ng-head"><span class="ng-icon" aria-hidden="true">&#128247;</span><div>
+<h2>Instagram Username Generator</h2>
+<p class="ng-desc">Unique, handle-safe Instagram usernames with dots and underscores.</p></div></div>
+<div class="field"><label for="instagram-keyword">Keyword or name (optional)</label>
+<input type="text" id="instagram-keyword" placeholder="e.g. alex, travel, food"></div>
+<div class="field"><label for="instagram-style">Style</label>
+<select id="instagram-style">
+<option value="aesthetic">Aesthetic</option>
+<option value="cool">Cool</option>
+<option value="cute">Cute</option>
+<option value="minimal">Minimal</option>
+</select></div>
+<div class="row ng-actions">
+<button class="btn btn-primary" type="button" data-action="generate">Generate Names</button>
+<button class="btn btn-secondary" type="button" data-action="regen">Regenerate</button>
+<button class="btn btn-secondary" type="button" data-action="copy-all">Copy All</button>
+</div>
+<ul class="ng-results" aria-live="polite"></ul>
+<p class="note ng-hint">Usernames are lowercase and handle-safe — dots, underscores and letters only.</p>
+</section>
+
+<section class="ng-card" id="gen-fantasy" data-gen="fantasy">
+<div class="ng-head"><span class="ng-icon" aria-hidden="true">&#129497;</span><div>
+<h2>Fantasy Name Generator</h2>
+<p class="ng-desc">Epic fantasy character names for elves, dwarves, orcs and more.</p></div></div>
+<div class="field"><label for="fantasy-race">Race</label>
+<select id="fantasy-race">
+<option value="elf">Elf</option>
+<option value="dwarf">Dwarf</option>
+<option value="orc">Orc</option>
+<option value="human">Human</option>
+<option value="wizard">Wizard</option>
+</select></div>
+<div class="field"><label for="fantasy-gender">Gender</label>
+<select id="fantasy-gender">
+<option value="any">Any</option>
+<option value="male">Male</option>
+<option value="female">Female</option>
+</select></div>
+<div class="row ng-actions">
+<button class="btn btn-primary" type="button" data-action="generate">Generate Names</button>
+<button class="btn btn-secondary" type="button" data-action="regen">Regenerate</button>
+<button class="btn btn-secondary" type="button" data-action="copy-all">Copy All</button>
+</div>
+<ul class="ng-results" aria-live="polite"></ul>
+<p class="note ng-hint">Pick a race and gender, then generate your character name.</p>
+</section>
+
+<section class="ng-card" id="gen-baby" data-gen="baby">
+<div class="ng-head"><span class="ng-icon" aria-hidden="true">&#128118;</span><div>
+<h2>Baby Name Generator</h2>
+<p class="ng-desc">Real baby names with meanings — boy, girl and unisex.</p></div></div>
+<div class="field"><label for="baby-gender">Gender</label>
+<select id="baby-gender">
+<option value="boy">Boy</option>
+<option value="girl">Girl</option>
+<option value="unisex">Unisex</option>
+</select></div>
+<div class="field"><label for="baby-style">Style</label>
+<select id="baby-style">
+<option value="modern">Modern</option>
+<option value="classic">Classic</option>
+<option value="unique">Unique</option>
+</select></div>
+<div class="row ng-actions">
+<button class="btn btn-primary" type="button" data-action="generate">Generate Names</button>
+<button class="btn btn-secondary" type="button" data-action="regen">Regenerate</button>
+<button class="btn btn-secondary" type="button" data-action="copy-all">Copy All</button>
+</div>
+<ul class="ng-results" aria-live="polite"></ul>
+<p class="note ng-hint">Each name comes with its meaning — copy the name you love.</p>
+</section>
+<section class="ng-card" id="gen-nickname" data-gen="nickname">
+<div class="ng-head"><span class="ng-icon" aria-hidden="true">&#128526;</span><div>
+<h2>Nickname Generator</h2>
+<p class="ng-desc">Cute, cool and funny nicknames from any name or word.</p></div></div>
+<div class="field"><label for="nickname-name">Name or word</label>
+<input type="text" id="nickname-name" placeholder="e.g. Alex, Sam, Jordan"></div>
+<div class="field"><label for="nickname-style">Style</label>
+<select id="nickname-style">
+<option value="cute">Cute</option>
+<option value="cool">Cool</option>
+<option value="funny">Funny</option>
+</select></div>
+<div class="row ng-actions">
+<button class="btn btn-primary" type="button" data-action="generate">Generate Names</button>
+<button class="btn btn-secondary" type="button" data-action="regen">Regenerate</button>
+<button class="btn btn-secondary" type="button" data-action="copy-all">Copy All</button>
+</div>
+<ul class="ng-results" aria-live="polite"></ul>
+<p class="note ng-hint">Enter a name first — the nicknames are built from it.</p>
+</section>
+
+<section class="ng-card" id="gen-clan" data-gen="clan">
+<div class="ng-head"><span class="ng-icon" aria-hidden="true">&#128101;</span><div>
+<h2>Clan &amp; Gang Name Generator</h2>
+<p class="ng-desc">Powerful clan, crew, biker and guild names for your squad.</p></div></div>
+<div class="field"><label for="clan-theme">Theme or word (optional)</label>
+<input type="text" id="clan-theme" placeholder="e.g. fire, night, iron"></div>
+<div class="field"><label for="clan-style">Style</label>
+<select id="clan-style">
+<option value="gaming">Gaming Clan</option>
+<option value="street">Street Crew</option>
+<option value="biker">Biker Gang</option>
+<option value="fantasy">Fantasy Guild</option>
+</select></div>
+<div class="row ng-actions">
+<button class="btn btn-primary" type="button" data-action="generate">Generate Names</button>
+<button class="btn btn-secondary" type="button" data-action="regen">Regenerate</button>
+<button class="btn btn-secondary" type="button" data-action="copy-all">Copy All</button>
+</div>
+<ul class="ng-results" aria-live="polite"></ul>
+<p class="note ng-hint">Add a theme word or leave it blank for pure clan names.</p>
+</section>
+
+</div>
+<h2>How it works</h2>
+<ol class="steps"><li>Pick one of the 8 name generators above.</li><li>Enter a keyword or topic and choose a style, then click Generate Names.</li><li>Copy the names you like, or tap the star to save them in My Favorite Names.</li></ol>
+<h2>Tips</h2>
+<ul><li>Short names are easier to remember — for YouTube and Instagram, keep it under 20 characters when you can.</li><li>Check availability before you commit: a great name may already be taken on YouTube, Instagram or your game.</li><li>Mix styles — generate with a keyword, then regenerate without one to compare ideas.</li></ul>
+<h2>Frequently asked questions</h2>
+<div class="faq-item"><h3>Is this name generator really free?</h3><p>Yes. All 8 name generators on this page are completely free to use. There is no sign-up, no download and no limit on how many names you generate.</p></div><div class="faq-item"><h3>Can I use the generated names for my YouTube channel, business or game?</h3><p>Yes. Every name this tool creates is free to use for your YouTube channel, business, game, Instagram account or clan. Check availability on the platform first, since popular names may already be taken.</p></div><div class="faq-item"><h3>How do I save my favorite names?</h3><p>Click the star next to any generated name to add it to your favorites. Favorites are saved in your browser with localStorage, so they stay there when you come back on the same device.</p></div><div class="faq-item"><h3>Are the baby names real names with meanings?</h3><p>Yes. The baby name generator uses real boy, girl and unisex names with their meanings. Pick a gender and a style — modern, classic or unique — to get 10 names at a time.</p></div><div class="faq-item"><h3>Can I generate Instagram usernames without numbers?</h3><p>Yes. Choose the minimal or aesthetic style and the generator creates clean, handle-safe usernames using dots and underscores instead of random numbers.</p></div><div class="faq-item"><h3>Do I need to sign up or download anything?</h3><p>No. Everything runs in your browser. No account, no app and no upload is needed — just pick a generator and click Generate Names.</p></div>
+<h2>Related tools</h2>
+<div class="related"><a href="../tools/title-generator.html">Title Generator</a><a href="../tools/youtube-title-generator.html">YouTube Title Generator</a><a href="../tools/youtube-tag-generator.html">YouTube Tag Generator</a><a href="../tools/youtube-hashtag-generator.html">YouTube Hashtag Generator</a><a href="../tools/writing-prompt-generator.html">Writing Prompt Generator</a></div>
+</main>
+<footer class="site-footer"><div class="footer-grid">
+<div><h4>Free Tools</h4>
+<p>21 free online tools for writers, creators, designers and marketers. Every tool runs in your browser — no sign-up, no uploads, no watermarks.</p></div>
+<div><h4>Names</h4><ul><li><a href="index.html">Name Generator</a></li></ul></div>
+<div><h4>Writing</h4><ul><li><a href="../tools/title-generator.html">Title Generator</a></li><li><a href="../tools/meta-description-generator.html">Meta Description Generator</a></li><li><a href="../tools/writing-prompt-generator.html">Writing Prompt Generator</a></li><li><a href="../tools/paragraph-rewriter.html">Paragraph Rewriter</a></li></ul></div><div><h4>Image</h4><ul><li><a href="../tools/image-compressor.html">Image Compressor</a></li><li><a href="../tools/image-resizer.html">Image Resizer</a></li><li><a href="../tools/image-cropper.html">Image Cropper</a></li><li><a href="../tools/image-format-converter.html">Image Format Converter</a></li></ul></div><div><h4>YouTube</h4><ul><li><a href="../tools/youtube-title-generator.html">YouTube Title Generator</a></li><li><a href="../tools/youtube-description-generator.html">YouTube Description Generator</a></li><li><a href="../tools/youtube-hashtag-generator.html">YouTube Hashtag Generator</a></li><li><a href="../tools/youtube-tag-generator.html">YouTube Tag Generator</a></li></ul></div><div><h4>SEO</h4><ul><li><a href="../tools/meta-tag-analyzer.html">Meta Tag Analyzer</a></li><li><a href="../tools/keyword-density-checker.html">Keyword Density Checker</a></li><li><a href="../tools/schema-markup-generator.html">Schema Markup Generator</a></li></ul></div><div><h4>Text</h4><ul><li><a href="../tools/word-counter.html">Word Counter</a></li><li><a href="../tools/case-converter.html">Case Converter</a></li><li><a href="../tools/text-cleaner.html">Text Cleaner</a></li></ul></div><div><h4>Utilities</h4><ul><li><a href="../tools/qr-code-generator.html">QR Code Generator</a></li><li><a href="../tools/percentage-calculator.html">Percentage Calculator</a></li></ul></div>
+<div><h4>Company</h4><ul>
+<li><a href="../about.html">About Us</a></li>
+<li><a href="../contact.html">Contact Us</a></li>
+</ul><h4>Legal</h4><ul>
+<li><a href="../privacy-policy.html">Privacy Policy</a></li>
+<li><a href="../disclaimer.html">Disclaimer</a></li>
+<li><a href="../terms.html">Terms and Conditions</a></li>
+</ul></div>
+</div><div class="footer-bottom">&copy; <span id="year">2026</span> Free Tools. All tools are free to use. Advertising may be shown by third-party ad networks in the future — see our Privacy Policy.</div></footer>
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  "use strict";
+  var FAV_KEY = "ft-name-favorites";
+
+  /* ---------- helpers ---------- */
+  function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+  function cap(s) { s = String(s || ""); return s.charAt(0).toUpperCase() + s.slice(1); }
+  function titleCase(s) {
+    return String(s || "").toLowerCase().split(/\s+/).filter(Boolean).map(cap).join(" ");
+  }
+  function cleanWord(s) { return String(s || "").trim().replace(/[^a-zA-Z0-9 ]/g, "").replace(/\s+/g, " "); }
+  function collect(make, count) {
+    var out = [], seen = {}, tries = 0;
+    while (out.length < count && tries < 600) {
+      tries++;
+      var s = make();
+      if (s && !seen[s]) { seen[s] = true; out.push(s); }
+    }
+    return out;
+  }
+  function shuffle(arr) {
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+  function copyText(text, btn) {
+    function done() {
+      var old = btn.textContent;
+      btn.textContent = "Copied";
+      setTimeout(function () { btn.textContent = old; }, 1500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+    } else { fallbackCopy(text); done(); }
+  }
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- favorites ---------- */
+  function loadFavs() {
+    try {
+      var raw = localStorage.getItem(FAV_KEY);
+      var arr = raw ? JSON.parse(raw) : [];
+      return Array.isArray(arr) ? arr.filter(function (x) { return typeof x === "string"; }) : [];
+    } catch (e) { return []; }
+  }
+  function saveFavs(list) {
+    try { localStorage.setItem(FAV_KEY, JSON.stringify(list)); } catch (e) {}
+  }
+  function isFav(name) { return loadFavs().indexOf(name) !== -1; }
+  function renderFavs() {
+    var list = loadFavs();
+    var ul = document.getElementById("favs-list");
+    var count = document.getElementById("favs-count");
+    var empty = document.getElementById("favs-empty");
+    count.textContent = "You have " + list.length + " favorite name" + (list.length === 1 ? "" : "s") + ".";
+    empty.classList.toggle("hidden", list.length > 0);
+    ul.innerHTML = "";
+    list.forEach(function (name) {
+      var li = document.createElement("li");
+      var span = document.createElement("span");
+      span.textContent = name;
+      var copy = document.createElement("button");
+      copy.type = "button";
+      copy.className = "btn btn-small btn-secondary ng-copy";
+      copy.textContent = "Copy";
+      copy.addEventListener("click", function () { copyText(name, copy); });
+      var rm = document.createElement("button");
+      rm.type = "button";
+      rm.className = "ng-remove";
+      rm.setAttribute("aria-label", "Remove from favorites");
+      rm.textContent = "✕";
+      rm.addEventListener("click", function () { toggleFav(name); });
+      li.appendChild(span); li.appendChild(copy); li.appendChild(rm);
+      ul.appendChild(li);
+    });
+  }
+  function syncFavButtons(name) {
+    document.querySelectorAll(".ng-fav").forEach(function (btn) {
+      if (btn.getAttribute("data-name") === name) {
+        var on = isFav(name);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+        btn.textContent = on ? "★" : "☆";
+      }
+    });
+  }
+  function toggleFav(name) {
+    var list = loadFavs();
+    var i = list.indexOf(name);
+    if (i >= 0) { list.splice(i, 1); } else { if (list.length >= 100) { list.shift(); } list.push(name); }
+    saveFavs(list);
+    renderFavs();
+    syncFavButtons(name);
+  }
+  document.getElementById("favs-copy-all").addEventListener("click", function () {
+    var list = loadFavs();
+    var btn = this;
+    if (!list.length) { btn.textContent = "No favorites yet"; setTimeout(function () { btn.textContent = "Copy All Favorites"; }, 1500); return; }
+    copyText(list.join("\n"), btn);
+  });
+  document.getElementById("favs-clear").addEventListener("click", function () {
+    saveFavs([]);
+    renderFavs();
+    document.querySelectorAll(".ng-fav").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", "false");
+      btn.textContent = "☆";
+    });
+  });
+  renderFavs();
+
+  /* ---------- word lists ---------- */
+  var GAMING_PREFIX = ["Shadow", "Viper", "Neon", "Ghost", "Turbo", "Iron", "Cyber", "Blaze", "Frost", "Storm", "Venom", "Rogue", "Lunar", "Pixel", "Quantum", "Savage", "Silent", "Toxic", "Ultra", "Vortex", "Zero", "Apex", "Nova", "Phantom", "Raven", "Wolf", "Dragon", "Titan", "Onyx", "Eclipse", "Havoc"];
+  var GAMING_CORE = ["Slayer", "Hunter", "Killer", "Knight", "Wolf", "Hawk", "Fox", "Dragon", "Reaper", "Striker", "Sniper", "Warrior", "Ninja", "Ranger", "Assassin", "Destroyer", "Guardian", "Raider", "Falcon", "Panther"];
+  var YT_PATTERNS = {
+    catchy: ["{T} Hub", "The {T} Show", "{T} Central", "{T} Daily", "All About {T}", "{T} TV", "Epic {T}", "Ultimate {T}", "Crazy {T}", "{T} Zone", "{T} Uncovered", "The Real {T}", "{T} HQ", "Simply {T}", "Fun {T}", "{T} Simplified"],
+    professional: ["{T} Academy", "The {T} Lab", "{T} Explained", "Learn {T}", "{T} Masters", "The {T} Channel", "Inside {T}", "{T} Institute", "{T} Pro", "The {T} Studio", "{T} Insights", "Mastering {T}", "The {T} Guide", "{T} Works", "Professional {T}", "{T} Experts"],
+    funny: ["Funny {T}", "{T} Fails", "The {T} Comedy Show", "Laugh With {T}", "{T} Gone Wild", "Silly {T}", "{T} and Chill", "The {T} Funhouse", "{T} LOL", "Weird {T}", "{T} Bloopers", "The {T} Joke", "{T} Madness", "Random {T}", "Oops {T}", "{T} Shenanigans"],
+    minimal: ["{T}", "The {T}", "{T} Co", "{T}.", "{T} Official", "Just {T}", "{T} Lab", "Studio {T}", "{T} Daily", "The {T} Project", "{T} & Co", "Hello {T}", "{T} Now", "This Is {T}", "{T} Life", "Dear {T}"]
+  };
+  var BIZ_ROOT = ["Nova", "Zen", "Vertex", "Lumina", "Nexa", "Orbit", "Atlas", "Ember", "Vantage", "Solace", "Nimbus", "Forge", "Harbor", "Beacon", "Summit", "Haven", "Pulse", "Prime", "Apex", "Bloom", "Crest", "Drift", "Echo", "Flint", "Grove", "Halo", "Iris", "Jade", "Kinetic", "Lumen", "Meridian", "North", "Onyx", "Pioneer", "Quest", "Ridge", "Sage", "Terra", "Unity", "Vale", "Willow", "Xenon", "Yield", "Zephyr"];
+  var BIZ_SUFFIX = {
+    modern: ["Labs", "Studio", "Works", "Co", "Collective", "Group", "Partners", "Digital", "HQ", "Ventures", "Innovations", "Systems", "Hub", "Nest"],
+    luxury: ["Luxe", "& Co", "Atelier", "House", "Signature", "Reserve", "Estates", "Royale", "Maison", "Heritage"],
+    playful: ["Pop", "Joy", "Bloom", "Buzz", "Pals", "Club", "Shack", "Sprinkles", "Boutique", "Haven"],
+    tech: ["Labs", "AI", "Tech", "Cloud", "Soft", "Systems", "Digital", "IO", "Works", "Hub"]
+  };
+  var IG_BASE = ["wanderer", "dreamer", "explorer", "creator", "pixel", "nova", "luna", "sky", "muse", "ember", "willow", "sage", "river", "storm", "echo", "iris", "velvet", "aurora", "breeze", "comet", "daisy", "frost", "hazel", "ivy", "juno", "karma", "lilac", "maple", "noor", "onyx", "pearl", "quinn", "rose", "sol", "terra", "uma", "violet", "wren", "zara"];
+  var IG_FILLER = ["vibes", "daily", "world", "official", "club", "life", "dreams", "moments", "style", "edits", "zone", "hub", "diaries", "aesthetic", "lover", "soul", "xo", "x"];
+  var FANTASY_FIRST = {
+    elf: { male: ["Aelar", "Thalion", "Elandor", "Faelar", "Rolen", "Sylvar", "Aerendyl", "Calen", "Ithil", "Eldrin", "Fenris", "Kael", "Rowan", "Taliesin", "Valen"], female: ["Elowen", "Aeliana", "Luthiel", "Seraphine", "Miriel", "Thalia", "Aranel", "Elenna", "Sylvara", "Niamh", "Elara", "Isolde", "Lirea", "Maelis", "Sylwen"] },
+    dwarf: { male: ["Thrain", "Borin", "Durgan", "Harbek", "Korvin", "Orin", "Rurik", "Dagnal", "Flint", "Bromm", "Karg", "Thord", "Ulfgar", "Bram", "Torin"], female: ["Helga", "Bruna", "Ingrid", "Sigrid", "Frida", "Greta", "Astrid", "Olga", "Berta", "Hilda", "Marta", "Freya", "Sigrun", "Kara", "Yrsa"] },
+    orc: { male: ["Grom", "Zarg", "Mok", "Thrak", "Urg", "Ghor", "Karg", "Ruk", "Durg", "Maz", "Vorg", "Shag", "Blud", "Grak", "Zog"], female: ["Groma", "Zarga", "Moka", "Urga", "Shagra", "Vora", "Durna", "Korga", "Rasha", "Belga", "Morga", "Torga", "Zula", "Hagra", "Snaga"] },
+    human: { male: ["Alden", "Cedric", "Edmund", "Gareth", "Roland", "Marcus", "Duncan", "Harold", "Oswald", "Tristan", "Percival", "Godric", "Leofric", "Anselm", "Bertram"], female: ["Eleanor", "Isolde", "Rosalind", "Beatrice", "Guinevere", "Matilda", "Adelaide", "Cecily", "Rowena", "Elinor", "Marian", "Sybil", "Winifred", "Agnes", "Constance"] },
+    wizard: { male: ["Eldrin", "Zephyr", "Magnus", "Alaric", "Cassian", "Dorian", "Evander", "Thaddeus", "Ambrose", "Cornelius", "Ignatius", "Lazarus", "Oberon", "Percival", "Septimus"], female: ["Morgana", "Seraphina", "Vivienne", "Rowena", "Isadora", "Celeste", "Octavia", "Priscilla", "Hilda", "Agatha", "Cordelia", "Minerva", "Ophelia", "Sybilla", "Zenobia"] }
+  };
+  var FANTASY_LAST = {
+    elf: ["Silverleaf", "Moonwhisper", "Starfall", "Thornwood", "Dawnblade", "Nightshade", "Windrider", "Leafsong", "Goldleaf", "Shadowmere", "Brightstar", "Frostwind", "Sunstrider", "Evenstar", "Willowbend"],
+    dwarf: ["Stonebeard", "Ironfist", "Goldhammer", "Deepdelver", "Rockseeker", "Anvilborn", "Coppervein", "Granitejaw", "Steelforge", "Mountainheart", "Oreborn", "Kegbreaker", "Battleaxe", "Stonefoot", "Ironhelm"],
+    orc: ["Skullcrusher", "Bloodaxe", "Bonechewer", "Warlord", "Fangbreaker", "Gorehowl", "Ironjaw", "Deathbringer", "Skullsplitter", "Bloodfist", "Ragescream", "Bonecrusher", "Wolfbane", "Grimtooth", "Stonefist"],
+    human: ["Ashford", "Blackwood", "Fairfax", "Goodwin", "Hargreaves", "Kingsley", "Lockwood", "Pemberton", "Radcliffe", "Sutton", "Thackeray", "Whitfield", "Wycliffe", "York", "Aldridge"],
+    wizard: ["Arcane", "Spellweaver", "Runeborn", "Starweaver", "Mooncaster", "Shadowspell", "Stormcaller", "Elderwood", "Nightingale", "Ravenscroft", "Blackthorne", "Silverwand", "Grimshaw", "Darkmoor", "Spellbound"]
+  };
+  var BABY_NAMES = {
+    boy: {
+      modern: [["Aarav", "peaceful"], ["Liam", "strong-willed warrior"], ["Noah", "rest and comfort"], ["Ethan", "strong and firm"], ["Lucas", "light"], ["Mason", "stone worker"], ["Logan", "little hollow"], ["James", "supplanter"], ["Oliver", "olive tree"], ["Elijah", "my God is Yahweh"], ["Henry", "ruler of the home"], ["Alexander", "defender of men"], ["Daniel", "God is my judge"], ["Mateo", "gift of God"], ["Leo", "lion"], ["Kai", "sea"], ["Ezra", "help"], ["Asher", "happy and blessed"], ["Felix", "lucky and happy"], ["Hugo", "mind and intellect"]],
+      classic: [["William", "resolute protector"], ["Thomas", "twin"], ["Charles", "free man"], ["George", "farmer"], ["Edward", "wealthy guardian"], ["Arthur", "bear"], ["Albert", "noble and bright"], ["Frederick", "peaceful ruler"], ["Walter", "ruler of the army"], ["Samuel", "God has heard"], ["Benjamin", "son of the right hand"], ["Joseph", "God will increase"], ["David", "beloved"], ["Michael", "who is like God"], ["Richard", "brave ruler"], ["Robert", "bright fame"], ["John", "God is gracious"], ["Christopher", "bearer of Christ"], ["Anthony", "priceless one"], ["Henry", "ruler of the home"]],
+      unique: [["Atlas", "bearer of the heavens"], ["Orion", "rising in the sky"], ["Zephyr", "west wind"], ["Cassius", "hollow"], ["Rowan", "little redhead"], ["Silas", "man of the forest"], ["Jasper", "treasurer"], ["Milo", "soldier"], ["Ronan", "little seal"], ["Kian", "ancient"], ["Zane", "gift from God"], ["Dario", "possessor of good"], ["Emmett", "universal"], ["Finn", "fair"], ["Holden", "hollow valley"], ["Jaxon", "God has been gracious"], ["Koda", "friend"], ["Lennox", "elm grove"], ["Maddox", "son of Madoc"], ["Nico", "victory of the people"]]
+    },
+    girl: {
+      modern: [["Ava", "life"], ["Sophia", "wisdom"], ["Mia", "mine"], ["Isla", "island"], ["Luna", "moon"], ["Harper", "harp player"], ["Camila", "young ceremonial attendant"], ["Ella", "fairy maiden"], ["Aria", "song or melody"], ["Scarlett", "red"], ["Grace", "grace"], ["Chloe", "young green shoot"], ["Lily", "pure"], ["Zoe", "life"], ["Nora", "light"], ["Layla", "night"], ["Riley", "courageous"], ["Hazel", "hazel tree"], ["Violet", "purple flower"], ["Ruby", "red gemstone"]],
+      classic: [["Elizabeth", "pledged to God"], ["Margaret", "pearl"], ["Victoria", "victory"], ["Catherine", "pure"], ["Eleanor", "shining light"], ["Rose", "rose flower"], ["Anne", "grace"], ["Mary", "beloved"], ["Helen", "bright one"], ["Clara", "bright and clear"], ["Alice", "noble"], ["Florence", "flourishing"], ["Beatrice", "she who brings happiness"], ["Charlotte", "free man"], ["Amelia", "work"], ["Abigail", "father's joy"], ["Hannah", "grace"], ["Sarah", "princess"], ["Emily", "rival"], ["Grace", "grace"]],
+      unique: [["Aurora", "dawn"], ["Freya", "noble woman"], ["Wren", "small bird"], ["Juniper", "evergreen tree"], ["Sage", "wise"], ["Ophelia", "help"], ["Seraphina", "fiery"], ["Celeste", "heavenly"], ["Delilah", "delicate"], ["Esme", "beloved"], ["Gemma", "gem"], ["Iris", "rainbow"], ["Lyra", "lyre"], ["Maeve", "she who intoxicates"], ["Nova", "new star"], ["Piper", "pipe player"], ["Stella", "star"], ["Willow", "willow tree"], ["Ivy", "faithfulness"], ["Skye", "island of clouds"]]
+    },
+    unisex: {
+      modern: [["Alex", "defender"], ["Jordan", "flowing down"], ["Taylor", "tailor"], ["Casey", "brave"], ["Riley", "courageous"], ["Avery", "ruler of the elves"], ["Morgan", "sea-born"], ["Charlie", "free man"], ["Sam", "told by God"], ["Jamie", "supplanter"], ["Robin", "bright fame"], ["Rowan", "little redhead"], ["Skyler", "scholar"], ["Dakota", "friendly one"], ["Emery", "brave"], ["Finley", "fair warrior"], ["Hayden", "fire"], ["Jessie", "gift"], ["Kendall", "valley of the River Kent"], ["Logan", "little hollow"]],
+      classic: [["Leslie", "garden of hollies"], ["Sidney", "wide island"], ["Ashley", "ash tree meadow"], ["Marion", "star of the sea"], ["Noel", "Christmas"], ["Francis", "free man"], ["Ellis", "benevolent"], ["Lane", "narrow road"], ["Blair", "field"], ["Aubrey", "elf ruler"], ["Cameron", "crooked nose"], ["Drew", "manly"], ["Quinn", "descendant of Conn"], ["Reese", "ardent"], ["Sasha", "defender of mankind"], ["Terry", "ruler of the people"], ["Val", "strong"], ["Wren", "small bird"], ["Jules", "youthful"], ["Robin", "bright fame"]],
+      unique: [["River", "flowing water"], ["Phoenix", "dark red"], ["Sage", "wise"], ["Echo", "reflected sound"], ["Onyx", "black gemstone"], ["Zephyr", "west wind"], ["Indigo", "deep blue"], ["Ember", "spark"], ["Ocean", "sea"], ["Storm", "tempest"], ["Sol", "sun"], ["Lux", "light"], ["Nyx", "night"], ["Ash", "ash tree"], ["Cypress", "cypress tree"], ["Juniper", "evergreen tree"], ["Marlow", "driftwood"], ["Sky", "sky"], ["Wren", "small bird"], ["Rowan", "little redhead"]]
+    }
+  };
+  var NICK_PATTERNS = {
+    cute: ["{N}y", "{N}ie", "Little {N}", "Sweet {N}", "Baby {N}", "{N} Boo", "{N}kins", "{N} Bear", "Miss {N}", "{N} Pie"],
+    cool: ["Captain {N}", "{N}ster", "Big {N}", "DJ {N}", "Super {N}", "{N} the Great", "Mr {N}", "Dr {N}", "{N} X", "The Real {N}"],
+    funny: ["{N}licious", "{N} Pop", "Sir {N}alot", "{N} Mc{N}", "Chunky {N}", "Silly {N}", "{N} Noodle", "Professor {N}", "{N} the Third", "Weird {N}"]
+  };
+  var CLAN_NOUN = ["Wolves", "Reapers", "Shadows", "Titans", "Vipers", "Ravens", "Dragons", "Kings", "Legends", "Outlaws", "Rebels", "Warriors", "Hunters", "Knights", "Phantoms", "Storm", "Legion", "Syndicate", "Brotherhood", "Cartel", "Crew", "Squad", "Riders", "Bandits", "Falcons"];
+  var CLAN_ADJ = ["Dark", "Iron", "Savage", "Neon", "Midnight", "Crimson", "Silent", "Golden", "Rogue", "Shadow", "Steel", "Thunder", "Venom", "Frost", "Blaze"];
+  var CLAN_PATTERNS = {
+    gaming: ["The {A} {N}", "{T} {N}", "Team {N}", "{N} Clan", "The {T} {N}", "{A} {N} Esports", "{N} of {T}", "{T} Legion", "The {N} Squad", "{A} {N}"],
+    street: ["The {T} {N}", "{N} Crew", "The {N}", "{T} Syndicate", "{A} {N}", "{N} of the Streets", "The {T} Cartel", "{T} Brotherhood", "{N} Empire", "The {A} {N}"],
+    biker: ["The {T} Riders", "{N} MC", "The {A} Riders", "{T} Brotherhood", "Iron {N}", "{N} of the Road", "The {T} {N}", "Free {N}", "{A} {N} MC", "The {N} Riders"],
+    fantasy: ["The {T} {N}", "{N} of {T}", "The {A} {N}", "{T} Guild", "Order of the {N}", "The {N} Order", "{A} {N} Guild", "Knights of {T}", "The {T} Fellowship", "{N} of the {A} Realm"]
+  };
+
+  /* ---------- generators ---------- */
+  function gamingGen(card) {
+    var kw = cap(cleanWord(card.querySelector("#gaming-keyword").value));
+    var style = card.querySelector("#gaming-style").value;
+    var prefixes = kw ? [kw].concat(GAMING_PREFIX) : GAMING_PREFIX;
+    var cores = kw ? [kw].concat(GAMING_CORE) : GAMING_CORE;
+    function num2() { return String(Math.floor(Math.random() * 90) + 10); }
+    function make() {
+      var p = pick(prefixes), c = pick(cores);
+      if (style === "cool") { return pick([p + c, p + "_" + c, c + num2(), p + c + "X"]); }
+      if (style === "funny") { return pick(["xX_" + p + c + "_Xx", c + "Master", "Captain " + c, "Sir " + p + c, p + c + "69", "NoScope" + c, "TheReal" + c]); }
+      if (style === "pro") { return pick([p + c + "TTV", p + c + "GG", c + " Esports", "Team " + p, p + c + "TV", "Pro" + c]); }
+      return pick(["Dark" + c, "Shadow" + c, c + " of Darkness", "Death" + c, "Deadly" + p, "Reaper" + c]);
+    }
+    return collect(make, 10);
+  }
+  function youtubeGen(card) {
+    var topic = titleCase(card.querySelector("#youtube-topic").value) || "Gaming";
+    var style = card.querySelector("#youtube-style").value;
+    var pats = YT_PATTERNS[style] || YT_PATTERNS.catchy;
+    var pool = shuffle(pats);
+    var out = pool.slice(0, 10).map(function (tpl) { return tpl.split("{T}").join(topic); });
+    return out;
+  }
+  function businessGen(card) {
+    var kw = cap(cleanWord(card.querySelector("#business-keyword").value));
+    var style = card.querySelector("#business-style").value;
+    var suffixes = BIZ_SUFFIX[style] || BIZ_SUFFIX.modern;
+    function fill(tpl, r1, r2, s) {
+      return tpl.split("{R}").join(r1).split("{K}").join(kw).split("{S}").join(s).replace("{R2}", r2);
+    }
+    function make() {
+      var r1 = pick(BIZ_ROOT), r2 = pick(BIZ_ROOT), s = pick(suffixes);
+      var pats = ["{R}{S}", "{R} {S}", "The {R} {S}", "{R} & {R2}"];
+      if (kw) {
+        pats = pats.concat(["{K} {S}", "{K} & {R}", "{K}{S}", "{K} {R}"]);
+        if (kw.length >= 3 && !/y$/i.test(kw)) { pats.push("{K}ly"); }
+      }
+      return fill(pick(pats), r1, r2, s);
+    }
+    return collect(make, 10);
+  }
+  function handleSafe(s) {
+    s = String(s || "").toLowerCase().trim().replace(/\s+/g, ".").replace(/[^a-z0-9._]/g, "");
+    s = s.replace(/([._])\1+/g, "$1").replace(/^[._]+|[._]+$/g, "");
+    return s.slice(0, 30).replace(/[._]+$/g, "");
+  }
+  function instagramGen(card) {
+    var kwRaw = card.querySelector("#instagram-keyword").value;
+    var kw = handleSafe(kwRaw) || pick(IG_BASE);
+    var style = card.querySelector("#instagram-style").value;
+    function make() {
+      var f = pick(IG_FILLER);
+      var n = Math.floor(Math.random() * 90) + 10;
+      var out;
+      if (style === "aesthetic") { out = pick([kw + "." + f, kw + "_" + f, f + "." + kw, "the." + kw, kw + ".aesthetic", kw + "__" + f, f + "_" + kw]); }
+      else if (style === "cool") { out = pick([kw + "xx", "x." + kw, kw + ".world", "real." + kw, kw + "official", kw + "_" + f, kw + "." + f, "its." + kw]); }
+      else if (style === "cute") { out = pick([kw + ".cutie", "cutie." + kw, kw + "babe", kw + ".boo", "sweet." + kw, kw + "_xo", kw + "loves", "baby." + kw]); }
+      else { out = pick([kw, kw + "." + f, kw + "_" + f, "the" + kw, kw + "daily", kw + "hq", kw + "co", kw + "official"]); }
+      return handleSafe(out) || kw;
+    }
+    var names = collect(make, 10);
+    /* keep handles short and unique even if the pool collides */
+    var seen = {}, finalNames = [];
+    names.forEach(function (h, i) {
+      var base = h;
+      var n = 2;
+      while (seen[base]) { base = h + n; n++; }
+      seen[base] = true;
+      finalNames.push(base);
+    });
+    return finalNames;
+  }
+  function fantasyGen(card) {
+    var race = card.querySelector("#fantasy-race").value;
+    var gender = card.querySelector("#fantasy-gender").value;
+    var firstPool = gender === "any"
+      ? FANTASY_FIRST[race].male.concat(FANTASY_FIRST[race].female)
+      : FANTASY_FIRST[race][gender];
+    var lastPool = FANTASY_LAST[race];
+    function make() { return pick(firstPool) + " " + pick(lastPool); }
+    return collect(make, 10);
+  }
+  function babyGen(card) {
+    var gender = card.querySelector("#baby-gender").value;
+    var style = card.querySelector("#baby-style").value;
+    var pool = shuffle(BABY_NAMES[gender][style] || BABY_NAMES[gender].modern);
+    return pool.slice(0, 10).map(function (pair) { return pair[0] + " — " + pair[1]; });
+  }
+  function nicknameGen(card) {
+    var name = cap(cleanWord(card.querySelector("#nickname-name").value));
+    if (!name) { return { error: "Please enter a name or word first." }; }
+    var style = card.querySelector("#nickname-style").value;
+    var pats = NICK_PATTERNS[style] || NICK_PATTERNS.cute;
+    var all = NICK_PATTERNS.cute.concat(NICK_PATTERNS.cool, NICK_PATTERNS.funny);
+    function make() {
+      var tpl = Math.random() < 0.8 ? pick(pats) : pick(all);
+      return tpl.split("{N}").join(name);
+    }
+    return { names: collect(make, 10) };
+  }
+  function clanGen(card) {
+    var theme = cap(cleanWord(card.querySelector("#clan-theme").value));
+    var style = card.querySelector("#clan-style").value;
+    var pats = CLAN_PATTERNS[style] || CLAN_PATTERNS.gaming;
+    function make() {
+      var t = theme || pick(CLAN_ADJ);
+      return pick(pats).split("{T}").join(t).split("{A}").join(pick(CLAN_ADJ)).split("{N}").join(pick(CLAN_NOUN));
+    }
+    return collect(make, 10);
+  }
+
+  var GENS = {
+    gaming: function (card) { return { names: gamingGen(card) }; },
+    youtube: function (card) { return { names: youtubeGen(card) }; },
+    business: function (card) { return { names: businessGen(card) }; },
+    instagram: function (card) { return { names: instagramGen(card) }; },
+    fantasy: function (card) { return { names: fantasyGen(card) }; },
+    baby: function (card) { return { names: babyGen(card) }; },
+    nickname: function (card) { return nicknameGen(card); },
+    clan: function (card) { return { names: clanGen(card) }; }
+  };
+
+  /* ---------- rendering + wiring ---------- */
+  function renderResults(card, names) {
+    var ul = card.querySelector(".ng-results");
+    ul.innerHTML = "";
+    names.forEach(function (name) {
+      var li = document.createElement("li");
+      var span = document.createElement("span");
+      span.textContent = name;
+      var fav = document.createElement("button");
+      fav.type = "button";
+      fav.className = "ng-fav";
+      fav.setAttribute("data-name", name);
+      fav.setAttribute("aria-label", "Save to favorites");
+      var on = isFav(name);
+      fav.setAttribute("aria-pressed", on ? "true" : "false");
+      fav.textContent = on ? "★" : "☆";
+      fav.addEventListener("click", function () { toggleFav(name); });
+      var copy = document.createElement("button");
+      copy.type = "button";
+      copy.className = "btn btn-small btn-secondary ng-copy";
+      copy.textContent = "Copy";
+      copy.addEventListener("click", function () { copyText(name, copy); });
+      li.appendChild(span); li.appendChild(fav); li.appendChild(copy);
+      ul.appendChild(li);
+    });
+  }
+  function showHint(card, text) {
+    var hint = card.querySelector(".ng-hint");
+    if (!hint) { return; }
+    if (!hint.getAttribute("data-default")) { hint.setAttribute("data-default", hint.textContent); }
+    hint.textContent = text;
+    setTimeout(function () { hint.textContent = hint.getAttribute("data-default"); }, 2500);
+  }
+  function runGenerate(card) {
+    var gen = GENS[card.getAttribute("data-gen")];
+    if (!gen) { return; }
+    var result = gen(card);
+    if (result.error) { showHint(card, result.error); return; }
+    card._names = result.names;
+    renderResults(card, result.names);
+  }
+  document.querySelectorAll(".ng-card").forEach(function (card) {
+    card.querySelectorAll("[data-action]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var action = btn.getAttribute("data-action");
+        if (action === "generate" || action === "regen") { runGenerate(card); return; }
+        if (action === "copy-all") {
+          var names = card._names || [];
+          if (!names.length) { showHint(card, "Generate some names first, then copy them all."); return; }
+          copyText(names.join("\n"), btn);
+        }
+      });
+    });
+  });
+})();
+</script>
+<button id="go-top" class="go-top" type="button" aria-label="Go to top">↑</button>
+</body>
+</html>
