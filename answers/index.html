@@ -31,6 +31,21 @@
 <p>Clear, step-by-step answers about online tools, calculators, fonts, signatures, photos and more. New answers are added daily — the newest answer is at the top.</p>
 </section>
 <!-- ANSWERS-START -->
+<section id="ai-technologies-used-with-react-js">
+<h2 class="section-title">Which AI Technologies Are Commonly Used with React.js?</h2>
+<p>React itself is only the user-interface layer, so AI features are normally added through APIs or JavaScript machine-learning libraries that React components call. The most common choices are large language model (LLM) APIs for chat and text generation, embeddings with vector search for semantic search and recommendations, speech and vision APIs, and in-browser models using libraries such as TensorFlow.js, Transformers.js or ONNX Runtime Web.</p>
+<h2 class="section-title">1. LLM APIs for Chat and Text</h2>
+<p>Chatbots, writing assistants, summarizers and support widgets in React apps usually send the user's message to a backend, which then calls an LLM API and streams the reply back to the component. Keeping the API key on the server is essential — a key placed in React code is visible to anyone who opens the browser's developer tools. The React side handles the message list, typing indicators and streaming text; the model itself runs on the provider's servers.</p>
+<h2 class="section-title">2. Embeddings and Vector Search</h2>
+<p>For "search by meaning" instead of exact keywords, text is converted into embeddings (lists of numbers) and stored in a vector database. When a user searches, React sends the query to the backend, the closest matches are found, and the results are rendered as normal components. This is also the basis of retrieval-augmented generation (RAG), where the matched documents are passed to an LLM so its answer is grounded in your own content.</p>
+<h2 class="section-title">3. Speech, Vision and Other AI APIs</h2>
+<p>Voice input and text-to-speech, image recognition, OCR (reading text from images), translation and content moderation are typically added the same way: the React component captures the audio, image or text, and an AI API returns the result. This keeps the app light, because the heavy processing happens outside the browser.</p>
+<h2 class="section-title">4. Machine Learning Inside the Browser</h2>
+<p>When data must stay on the device or work offline, models can run directly in the browser with TensorFlow.js, Transformers.js or ONNX Runtime Web. Common examples are background removal, pose and face detection, small text-classification models and image filters. The trade-off is download size and speed: the model file has to load in the visitor's browser, so this suits smaller models rather than large language models.</p>
+<h2 class="section-title">How to Choose</h2>
+<p>Use an API when you need the strongest models, fast setup and no model hosting; use in-browser ML when privacy, offline use or zero per-request cost matters more. In both cases, React's job stays the same — collecting input, showing loading and streaming states, and displaying results clearly. AI coding assistants are a separate category: they help developers write React code, but they are not part of the running app.</p>
+<p>If you want to explore practical AI tools and guides, see our <a href="https://huain12.github.io/ai-tools-hub/">AI Tools Hub</a>. For building a website or web app with features like these, see <a href="https://huain12.github.io/webstudio27/">WebStudio.27</a>.</p>
+</section>
 <section id="add-degree-to-email-signature">
 <h2 class="section-title">How Can I Properly Add My Degree to My Email Signature?</h2>
 <p>Put your highest relevant degree right after your name, using its standard abbreviation, and keep the rest of the signature simple.</p>
@@ -42,7 +57,7 @@
 <h2 class="section-title">Common Mistakes to Avoid</h2>
 <p>Do not list every degree you hold. If you have a bachelor's and a master's, show only the highest or most relevant one; a long string of letters looks cluttered and can read as showing off. Avoid adding the university name and graduation year in an everyday signature — that detail belongs on a CV or LinkedIn profile, not under every email. Also skip degrees that are unrelated to your current work, and never use an abbreviation for a degree you have not actually completed, such as writing PhD while you are still a candidate; in that case, "PhD Candidate" is the honest form if you mention it at all.</p>
 <p>Finally, check your company's policy before editing your signature, since many organisations use a fixed template. Keep the font, size and colour consistent with the rest of the signature, and test it by sending yourself an email on both desktop and mobile to make sure the lines break cleanly.</p>
-<p>You can polish the text of your signature with our free <a href="../tools/case-converter.html">Case Converter</a> and <a href="../tools/word-counter.html">Word Counter</a>.</p>
+<p>You can polish the text of your signature with our free <a href="../tools/case-converter.html">Case Converter</a> and <a href="../tools/word-counter.html">Word Counter</a>. If you also want a handwritten-style signature image to place above your name and degree, you can create one free with our <a href="https://huain12.github.io/signature-maker/">Signature Generator Pro</a>.</p>
 </section>
 <!-- ANSWERS-END -->
 </main>
